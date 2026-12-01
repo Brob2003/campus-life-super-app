@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Campus Life Super App | Home</title>
+  <!-- Bootstrap 5 CSS (loaded before custom CSS) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Shared Navigation Bar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-crimson">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">CampusHub</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Dashboard</a></li>
+          <li class="nav-item"><a class="nav-link" href="dining.html">Dining &amp; Hours</a></li>
+          <li class="nav-item"><a class="nav-link" href="events.html">Events &amp; Clubs</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="py-5 bg-light border-bottom">
+    <div class="container">
+      <h1 class="display-5 fw-bold">Your Entire Campus in One Place</h1>
+      <p class="lead text-muted">Check dining hours, track campus weather, and RSVP to student events.</p>
+      <a href="events.html" class="btn btn-crimson btn-lg">Explore Today's Events</a>
+    </div>
+  </header>
+
+  <!-- Main Dashboard Grid -->
+  <main class="container my-5">
+    <div class="row g-4">
+      <!-- Live Campus Weather Card (API Integration Target) -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">Campus Weather</h5>
+            <p id="weather-status" class="card-text text-muted">Loading campus conditions...</p>
+            <button id="refresh-weather-btn" class="btn btn-outline-secondary btn-sm">Refresh Weather</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dining Quick-Status Card -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">Dining Hall Status</h5>
+            <p class="card-text">Main Dining Hall: <span class="badge bg-success">Open until 8:00 PM</span></p>
+            <a href="dining.html" class="btn btn-sm btn-crimson">View Menus</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured Event Card -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">Next Campus Event</h5>
+            <p class="card-text">Cybersecurity Club CTF Night — Tonight at 6:30 PM.</p>
+            <a href="events.html" class="btn btn-sm btn-crimson">See All Events</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="text-center py-4 text-muted border-top">
+    <small>Campus Life Super App MVP &copy; 2026</small>
+  </footer>
+
+  <!-- Bootstrap JS Bundle & Custom Script -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
