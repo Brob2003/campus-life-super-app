@@ -1,0 +1,30 @@
+/* Custom Campus Theme Variables */
+:root {
+  --campus-crimson: #8b0000;
+  --campus-crimson-dark: #660000;
+}
+
+/* Custom Navbar & Button Overrides */
+.bg-crimson {
+  background-color: var(--campus-crimson);
+}
+
+.btn-crimson {
+  background-color: var(--campus-crimson);
+  color: #ffffff;
+  border: none;
+}
+
+.btn-crimson:hover {
+  background-color: var(--campus-crimson-dark);
+  color: #ffffff;
+}
+
+/* Subtle Card Hover Transition */
+.card {
+  transition: transform 0.15s ease-in-out;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
