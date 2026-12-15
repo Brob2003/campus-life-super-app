@@ -1,18 +1,27 @@
-/* Custom Campus Theme Variables */
+/* ==========================================================================
+   Campus Life Super App - Custom Stylesheet
+   Pairs with Bootstrap 5 to provide campus brand colors, keyboard focus
+   states, subtle card transitions, and responsive media query adjustments.
+   ========================================================================== */
+
+/* Brand Color Tokens */
 :root {
-  --campus-crimson: #8b0000;
-  --campus-crimson-dark: #660000;
+  --campus-crimson: #8b0000;       /* Primary brand color for navbars and buttons */
+  --campus-crimson-dark: #660000;  /* Darker shade for hover and active states */
+  --campus-focus-ring: #ffd166;    /* High-contrast outline for keyboard focus */
 }
 
-/* Custom Navbar & Button Overrides */
+/* Brand Navigation Bar Background */
 .bg-crimson {
   background-color: var(--campus-crimson);
 }
 
+/* Primary Brand Button Styling */
 .btn-crimson {
   background-color: var(--campus-crimson);
   color: #ffffff;
   border: none;
+  transition: background-color 0.2s ease, transform 0.15s ease-in-out;
 }
 
 .btn-crimson:hover {
@@ -20,11 +29,47 @@
   color: #ffffff;
 }
 
-/* Subtle Card Hover Transition */
+/* Visible Keyboard Focus Indicator for Accessibility */
+.btn-crimson:focus-visible,
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--campus-focus-ring);
+  outline-offset: 2px;
+}
+
+/* Dashboard & Feature Card Lift Transition */
 .card {
-  transition: transform 0.15s ease-in-out;
+  transition: transform 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
 }
 
 .card:hover {
   transform: translateY(-3px);
+}
+
+/* ==========================================================================
+   Responsive Media Queries (Mobile, Tablet, and Motion Preferences)
+   ========================================================================== */
+
+/* Tablet and smaller screens: tighten hero padding for compact viewports */
+@media (max-width: 767.98px) {
+  header.py-5 {
+    padding-top: 2.5rem !important;
+    padding-bottom: 2.5rem !important;
+  }
+
+  .display-5 {
+    font-size: 2rem;
+  }
+}
+
+/* Respect user preference for reduced motion on hover/transform animations */
+@media (prefers-reduced-motion: reduce) {
+  .btn-crimson,
+  .card {
+    transition: none;
+  }
+
+  .card:hover {
+    transform: none;
+  }
 }
